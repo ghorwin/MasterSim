@@ -721,12 +721,7 @@ void MSIMMainWindow::on_actionHelpMasterSimWebpage_triggered() {
 
 
 void MSIMMainWindow::on_actionHelpOnlineManual_triggered() {
-	QString helpUrl = MASTERSIM_ONLINE_MANUAL_URL;
-	if (MSIMLanguageHandler::instance().langId() == "de")
-		helpUrl += "_de.html";
-	else
-		helpUrl += "_en.html";
-	QDesktopServices::openUrl(QUrl(helpUrl));
+	QDesktopServices::openUrl(QUrl(MASTERSIM_ONLINE_MANUAL_URL));
 }
 
 

@@ -10,7 +10,7 @@
 const char * const ORG_NAME				= "IBK";
 const char * const DOT_FILE_EXTENSION	= ".msim";
 
-const char * const MASTERSIM_NEWS_URL				= "https://bauklimatik-dresden.de/software/mastersimulator/news.html";
+const char * const MASTERSIM_NEWS_URL				= "https://bauklimatik-dresden.de/downloads/mastersim/news.html";
 const char * const MASTERSIM_URL					= "https://bauklimatik-dresden.de/software/mastersimulator";
 const char * const MASTERSIM_BUG_REPORT				= "https://github.com/ghorwin/MasterSim/issues";
 const char * const MASTERSIM_ONLINE_MANUAL_URL		= "https://bauklimatik-dresden.de/software/mastersimulator/mastersim-dokumentation/";
