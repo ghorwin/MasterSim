@@ -15,7 +15,7 @@
 #define MSIM_VERSION_MINOR 9
 #define MSIM_VERSION_PATCH 8
 
-#define MSIM_RELEASE_DATE "December 31st, 2024"
+#define MSIM_RELEASE_DATE "December 17st, 2026"
 
 // Stringification helpers; produce a single string literal (e.g. "0.9.8"), which is
 // required by the resource compilers (no concatenation of adjacent string literals).
